@@ -1,0 +1,127 @@
+# Streamlit Configuration File
+# This file controls the appearance and behavior of your Streamlit app
+
+[theme]
+# Primary accent color for interactive elements (buttons, sliders, etc.)
+primaryColor = "#6366F1"  # Modern indigo blue
+
+# Background color for the main content area
+backgroundColor = "#0E1117"  # Dark background
+
+# Background color for sidebar and other secondary areas
+secondaryBackgroundColor = "#1F2937"  # Slightly lighter dark gray
+
+# Text color
+textColor = "#FAFAFA"  # Off-white for better readability
+
+# Font family for the entire app
+font = "sans serif"
+
+# Base theme ("light" or "dark")
+base = "dark"
+
+[server]
+# Enable CORS for development
+enableCORS = false
+enableXsrfProtection = true
+
+# Port configuration (default: 8501)
+# port = 8501
+
+# Address to listen on
+# address = "localhost"
+
+[browser]
+# Automatically open browser on start
+gatherUsageStats = false
+
+[runner]
+# Run the script on file changes
+# magicEnabled = true
+
+# CUSTOM COLOR SCHEMES - Uncomment a section below to use a different theme!
+
+# =============================================================================
+# OCEAN BLUE THEME (Current)
+# =============================================================================
+# A professional dark theme with blue accents
+# primaryColor = "#6366F1"
+# backgroundColor = "#0E1117"
+# secondaryBackgroundColor = "#1F2937"
+# textColor = "#FAFAFA"
+
+# =============================================================================
+# EMERALD GREEN THEME
+# =============================================================================
+# A fresh, modern theme with green accents
+# [theme]
+# primaryColor = "#10B981"
+# backgroundColor = "#0F172A"
+# secondaryBackgroundColor = "#1E293B"
+# textColor = "#F1F5F9"
+# font = "sans serif"
+# base = "dark"
+
+# =============================================================================
+# SUNSET ORANGE THEME
+# =============================================================================
+# A warm, vibrant theme with orange accents
+# [theme]
+# primaryColor = "#F97316"
+# backgroundColor = "#111827"
+# secondaryBackgroundColor = "#1F2937"
+# textColor = "#F9FAFB"
+# font = "sans serif"
+# base = "dark"
+
+# =============================================================================
+# PURPLE DREAM THEME
+# =============================================================================
+# A creative theme with purple accents
+# [theme]
+# primaryColor = "#A855F7"
+# backgroundColor = "#0C0A1F"
+# secondaryBackgroundColor = "#1E1B3C"
+# textColor = "#FAF5FF"
+# font = "sans serif"
+# base = "dark"
+
+# =============================================================================
+# ROSE GOLD THEME
+# =============================================================================
+# An elegant theme with pink accents
+# [theme]
+# primaryColor = "#EC4899"
+# backgroundColor = "#18181B"
+# secondaryBackgroundColor = "#27272A"
+# textColor = "#FAFAFA"
+# font = "sans serif"
+# base = "dark"
+
+# =============================================================================
+# LIGHT BLUE PROFESSIONAL THEME
+# =============================================================================
+# A clean, light theme for those who prefer brightness
+# [theme]
+# primaryColor = "#0EA5E9"
+# backgroundColor = "#FFFFFF"
+# secondaryBackgroundColor = "#F1F5F9"
+# textColor = "#1E293B"
+# font = "sans serif"
+# base = "light"
+
+# =============================================================================
+# CUSTOM INSTRUCTIONS
+# =============================================================================
+# To use a different theme:
+# 1. Comment out the current [theme] section at the top
+# 2. Uncomment your preferred theme section
+# 3. Restart your Streamlit app
+#
+# To create your own custom colors:
+# - Use hex color codes (e.g., #6366F1)
+# - Test your colors for contrast and readability
+# - primaryColor: buttons, links, interactive elements
+# - backgroundColor: main content area
+# - secondaryBackgroundColor: sidebar, expanders
+# - textColor: all text

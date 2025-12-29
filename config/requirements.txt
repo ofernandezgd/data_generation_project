@@ -1,0 +1,22 @@
+# Core dependencies - pinned for reproducibility
+streamlit==1.39.0
+google-generativeai==0.8.3
+psycopg2-binary==2.9.9
+pandas==2.2.2
+sqlalchemy==2.0.36
+langfuse==2.40.0
+python-dotenv==1.0.1
+
+# Utilities
+zipfile38==0.0.3
+regex==2024.5.15
+
+# Visualization
+seaborn==0.13.2
+matplotlib==3.8.4
+plotly==5.17.0
+
+# Additional dependencies needed for proper functioning
+pydantic==2.5.3
+pydantic-settings==2.1.0
+

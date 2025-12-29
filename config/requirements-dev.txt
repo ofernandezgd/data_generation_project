@@ -1,0 +1,38 @@
+# Install production dependencies first
+-r requirements.txt
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+pytest-asyncio==0.23.2
+pytest-mock==3.12.0
+pytest-xdist==3.5.0
+
+# Code quality
+black==23.12.1
+isort==5.13.2
+ruff==0.1.11
+mypy==1.8.0
+
+# Type stubs
+types-requests==2.31.0.20231231
+types-python-dateutil==2.8.19.14
+
+# Security
+bandit==1.7.6
+safety==3.0.1
+
+# Pre-commit hooks
+pre-commit==3.6.0
+
+# Development tools
+ipython==8.19.0
+ipdb==0.13.13
+
+# Documentation
+sphinx==7.2.6
+sphinx-rtd-theme==2.0.0
+
+# Load testing (optional)
+locust==2.20.0
+
